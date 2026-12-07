@@ -1,0 +1,34 @@
+﻿<!-- the page that appears when your adding a class-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adding a Class</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+
+<body>
+    <main class="page">
+        <h1>Add a Class</h1>
+        <form id="class-form">
+            <label>Class Name<input id="name" placeholder="Calculus" required /></label>
+            <label>Course code<input id="code" placeholder="MATH1234" /></label>
+            <label>Professor Email<input id="email" type="email" placeholder="stew@dal.ca" /></label>
+            <label>Course Link<input id="link" type="url" placeholder="dal.brightspace.com/math" /></label>
+            <label>Credit Hours<input id="credit-hours" type="number" step="0.5" min="0" value="3" required /></label>
+
+            <div class="form-buttons">
+                <button type="submit" class="button">Save</button>
+                <a id="cancel" href="index.html" class="button secondary">Cancel</a>
+            </div>
+        </form>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="add.js"></script>
+
+</body>
+</html>

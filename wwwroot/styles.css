@@ -1,0 +1,388 @@
+﻿:root {
+    --background: #E2F9B8;
+    --card: #bbce8a;
+    --text: #313715;
+    --accent: #939F5C;
+    --danger: #D16014;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.back-button {
+    background-color: var(--danger);
+    position: absolute;
+    top: 16px;
+    left: 16px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    font: inherit;
+    padding: 8px 10px;
+    border: 1px solid var(--text);
+    border-radius: 8px;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.page {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.page.wide{
+    max-width: none;
+    margin: 0;
+    padding: 24px 32px;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.gpa-title {
+    margin: 0;
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.gpa-area {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.gpa-box {
+   
+    background-color: var(--card);
+    color: var(--text);
+    border-radius: 15px;
+    padding: 12px 20px;
+}
+
+.gpa-number {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.gpa-label {
+    font-size: 0.85rem;
+}
+
+.class-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    max-width: 720px;
+    margin-bottom: 20px;
+}
+
+.class-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    background-color: var(--card);
+    color: var(--text);
+    border-radius: 15px;
+    padding: 16px 20px;
+    cursor: pointer;
+}
+
+.class-card:hover {
+    filter: brightness(0.95);
+}
+
+.class-name {
+    font-weight: bold;
+    font-size: 2rem;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.class-info{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    flex: 1;
+}
+
+.button {
+    display: inline-block;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 20px;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button.secondary {
+    background-color: transparent;
+    color: var(--text);
+
+}
+
+.button.danger {
+    background-color: var(--danger);
+    height: 48px;
+}
+
+.summary{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    background-color: var(--card);
+    border-radius: 15px;
+    padding: 16px 20px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.summary-link {
+    display: inline-block;
+    color: var(--text);
+    font-weight: bold;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.summary a{
+    color: var(--text);
+    font-weight: normal;
+}
+
+.summary a:hover, .summary-link:hover {
+    text-decoration: underline;
+}
+
+.items-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.items-table th {
+    text-align: left;
+    padding: 6px 4px;
+}
+
+.items-table td {
+    padding: 4px;
+}
+
+/*canging its look cuz this is ugo*/
+/*.delete-item {
+    background: none;
+    border: none;
+    color: var(--danger);
+    font-size 1.1 rem;
+    cursor: pointer;
+}*/
+
+.items-table th:nth-child(2), .items-table th:nth-child(3){
+    width: 22%;
+}
+
+/*adding to make the grade presetating look better*/
+.class-code, .card-link {
+    font-size: 0.9rem;
+    color: var(--text);
+    overflow-wrap: anywhere;
+}
+
+.class-grade {
+    text-align: left;
+    align-self: center;
+}
+
+.class-letter{
+    font-weight: bold;
+    font-size: 3rem;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.class-percent {
+    font-size: 0.9rem;
+}
+
+/*better deleite ubtton and a cute edit button*/
+
+.title-row{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.title-code {
+    font-weight: normal;
+}
+
+.icon-button:hover{
+    filter: brightness(0.9);
+}
+
+.icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: var(--danger);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.icon-button2 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 2rem;
+    text-align: center;
+    padding: 4px;
+    line-height: 1;
+}
+.plus {
+    position: relative;
+    top: -2px;
+}
+
+.icon-button3 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+/*i want the item entering to look better ig*/
+
+.items-table input {
+    background-color: transparent;
+    border: 1px solid transparent;
+}
+
+.items-table input:focus {
+    background-color: white;
+    border-color: var(--text);
+    outline: none;
+}
+
+/*i wanna make the class box prettier, idk how yet tho, i have no vierions */
+
+.class-name-row{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: baseline;
+    margin-bottom: 1em;
+}
+
+.class-code{
+    font-weight: normal;
+}
+
+/*adding more card details, this is getting source long lol*/
+
+.class-notes{
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 16px;
+    border-left: 2px solid var(--text);
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    min-width: 130px;
+
+}
+
+.class-notes li::before {
+    content: '★';
+    margin-right: 6px;
+}
+
+.class-notes li {
+    white-space: pre-line;
+}
+
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"]{
+    -moz-appearance: textfield;
+    appearance: textfield;
+}

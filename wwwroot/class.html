@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Class</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="page">
+        <a href="index.html" class="button back-button">&larr; All classes</a>
+
+        <!-- class.js fills in all these blacks-->
+        
+        <div class="title-row">
+            <h1 id="class-title"></h1>
+            <a id="edit-class" class="icon-button3" title="Edit class">✎</a> <!-- so this isnt working rn, let is be-->
+            </div>
+
+            <a id="class-link" class="summary-link" target="_blank" rel="noopener">Open in Brightspace</a>
+
+            <div class="summary">
+                <div>Current grade: <strong id="class-percent"></strong></div>
+                <div>Letter: <strong id="class-letter"></strong></div>
+                <div id="email-box">Professor: <a id="class-email" target="_blank" rel="noopener"></a></div>
+            </div>
+
+            <table class="items-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Weight %</th>
+                        <th>Grade %</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="items"></tbody>
+                <!--<tfoot>
+                    <tr class="new-item-row">
+                        <td><input id="new-name" placeholder="Test 1"></td>
+                        <td><input id="new-weight" type="number" min="0" step="any" placeholder="30"></td>
+                        <td><input id="new-grade" type="number" min="0" step="any" placeholder="-" /></td>
+                        <td><button id="add-item" class="icon-button" title="add item">+</button></td>
+                    </tr>
+                </tfoot>-->
+            </table>
+
+            <div class="form-buttons">
+                <button id="delete-class" class="button danger">Delete class</button>
+                <button id="add-item" class="icon-button2" title="Add item"><span class="plus">+</span></button>
+            </div>
+        </main>
+
+        <script src="storage.js"></script>
+        <script src="grades.js"></script>
+        <script src="class.js"></script>
+
+    </body>
+    </html>
